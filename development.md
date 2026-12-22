@@ -33,9 +33,9 @@ All settings are in `src/main/resources/application.yml` and can be overridden w
 
 | Env var | Property | Default |
 |---|---|---|
-| `DB_URL` | `spring.datasource.url` | `jdbc:postgresql://localhost:5434/event_tickets` |
-| `DB_USERNAME` | `spring.datasource.username` | `postgres` |
-| `DB_PASSWORD` | `spring.datasource.password` | `postgres` |
+| `DB_URL` | `spring.datasource.url` | `jdbc:postgresql://192.168.56.2:54311/kajidb` |
+| `DB_USERNAME` | `spring.datasource.username` | `kaji` |
+| `DB_PASSWORD` | `spring.datasource.password` | see `application.yml` |
 | `JWT_SECRET` | `app.jwt.secret` | dev-only value (must be ≥ 32 chars) |
 | `JWT_EXPIRATION` | `app.jwt.expiration` | `1h` (any Spring duration: `30m`, `2h`, ...) |
 | `ADMIN_EMAIL` | `app.admin.email` | `admin@tickets.local` |
