@@ -10,7 +10,7 @@
 
 ```sh
 cd backend
-docker compose up -d --build     # PostgreSQL + API on http://localhost:8090
+docker compose up -d --build     # API on http://localhost:8090 (database settings: /home/saonang/env/.env)
 ```
 
 Then open `android/` in Android Studio and run the app on an emulator.

@@ -13,7 +13,7 @@
 **Option A: Docker**
 
 ```bash
-docker compose up -d
+docker compose up -d postgres
 ```
 
 This starts PostgreSQL 18 on port 5434 (user/password `postgres`/`postgres`) and creates the `event_tickets` and `event_tickets_test` databases.

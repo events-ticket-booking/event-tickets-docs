@@ -221,5 +221,5 @@ api POST /api/auth/register @{ email = "dara@example.com"; password = "Password1
 - Steps 2–16 need a new event each time you run the plan. Repeat step 2.
 - 401 and 403 responses from the security layer have an empty body, so only the `HTTP` line is printed.
 - To see a full response as JSON, add `| ConvertTo-Json`.
-- To start from an empty database: `docker compose down -v`, then `docker compose up -d --build`.
+- `docker compose down -v` does not empty the API database: the API uses the self-hosted PostgreSQL, and that command only removes the local test database.
 - The full API reference is in [api.md](api.md).
