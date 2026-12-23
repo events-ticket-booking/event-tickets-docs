@@ -218,5 +218,5 @@ api POST /api/auth/register '{"email": "dara@example.com", "password": "Password
 - 401 and 403 responses from the security layer have an empty body, so only the `HTTP` line is printed.
 - To pretty-print a response, add `| jq`, e.g. `api GET /api/events/$EVENT | jq`.
 - `'{"eventId": '$EVENT', …}'` closes the single quotes around `$EVENT` so the shell fills in its value.
-- `docker compose down -v` does not empty the API database: the API uses the self-hosted PostgreSQL, and that command only removes the local test database.
+- `docker compose down -v` does not empty the database: the API uses the self-hosted PostgreSQL.
 - The full API reference is in [api.md](api.md).

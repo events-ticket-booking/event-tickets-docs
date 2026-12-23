@@ -107,7 +107,7 @@ Implementation details and test coverage for each rule: [business-rules.md](busi
 | NFR-10 | Maintainability | Schema changes go through versioned Flyway migrations. Hibernate only validates the schema. |
 | NFR-11 | Testability | Unit tests run without a database (`./mvnw test`). Integration tests run against real PostgreSQL (`./mvnw verify`). |
 | NFR-12 | Operability | A health endpoint (`/actuator/health`) is available for monitoring. |
-| NFR-13 | Portability | Runs anywhere with JDK 25 and PostgreSQL 15+. The Maven wrapper is included, and `docker-compose.yml` provides PostgreSQL. |
+| NFR-13 | Portability | Runs anywhere with JDK 25 and PostgreSQL 15+. The Maven wrapper is included, and `docker-compose.yml` runs the API against an external PostgreSQL. |
 
 ## 5. Assumptions and decisions
 

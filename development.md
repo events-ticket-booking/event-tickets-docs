@@ -5,20 +5,14 @@
 | Tool | Version |
 |---|---|
 | JDK | 25 |
-| PostgreSQL | 15+ (developed against 18) **or** Docker |
+| PostgreSQL | 15+ (developed against 18) |
 | Maven | not required: use the wrapper `./mvnw` (macOS/Linux) or `mvnw.cmd` (Windows) |
 
 ## 1. Database
 
-**Option A: Docker**
+The app uses the self-hosted PostgreSQL by default (`192.168.56.2:54311/kajidb`). Docker Compose runs only the API.
 
-```bash
-docker compose up -d postgres
-```
-
-This starts PostgreSQL 18 on port 5434 (user/password `postgres`/`postgres`) and creates the `event_tickets` and `event_tickets_test` databases.
-
-**Option B: local PostgreSQL**
+To use your own PostgreSQL instead, and for the integration tests, create these databases:
 
 ```sql
 CREATE DATABASE event_tickets;
