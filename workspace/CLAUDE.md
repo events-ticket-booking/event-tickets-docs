@@ -2,6 +2,7 @@
 
 - `backend/`: Spring Boot 4.1 API (Java 25, PostgreSQL, JWT). Run with `cd backend && docker compose up -d --build` (API on :8090).
 - `android/`: Kotlin + Jetpack Compose app (MVVM). Build and test with `cd android && ./gradlew assembleDebug testDebugUnitTest`.
+- `web/`: Next.js + Tailwind CSS app. Run with `cd web && npm run dev` (gallery on :3000/gallery). Check with `npm run lint && npm run build`.
 - `docs/homework/`: the homework briefs. `android/README.md` maps each app rule to the code that implements it.
 
 ## Android UI rules
@@ -18,6 +19,12 @@
   using `ui/gallery/SampleData.kt`, so it can be checked without the backend.
 - Colors come from `MaterialTheme.colorScheme` roles (see `ui/theme/Color.kt` for the mapping); never hard-code colors
   in components or screens.
+
+## Web UI rules
+
+- Pages build their UI from the shared components in `web/src/components/`. If none fits, add one there first, then use it.
+- Every new or changed component gets an example in `web/src/app/gallery/Gallery.tsx`, using `sampleData.ts`.
+- Use the colour roles in `web/src/app/globals.css` (same roles as Android); never hard-code colours.
 
 ## Android architecture rules
 
