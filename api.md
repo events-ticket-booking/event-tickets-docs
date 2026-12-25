@@ -8,7 +8,7 @@ Authenticated endpoints need this header:
 Authorization: Bearer <accessToken>
 ```
 
-Runnable examples for every endpoint are in [`../api.http`](../backend/api.http).
+Runnable examples for every endpoint are in [`api.http`](https://github.com/events-ticket-booking/event-tickets-backend/blob/main/api.http).
 
 ## Endpoint summary
 

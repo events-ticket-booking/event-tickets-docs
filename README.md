@@ -4,12 +4,12 @@
 
 | # | Brief | Built in |
 |---|---|---|
-| 01 | [Event Tickets API: business rules to implement](homework/01-backend-api-business-rules.jpg) | [`backend/`](../backend/README.md) |
-| 02 | [Event Tickets app: build the app on top of the API rules](homework/02-android-app-rules.jpg) | [`android/`](../android/README.md) |
+| 01 | [Event Tickets API: business rules to implement](homework/01-backend-api-business-rules.jpg) | [`event-tickets-backend`](https://github.com/events-ticket-booking/event-tickets-backend/blob/main/README.md) |
+| 02 | [Event Tickets app: build the app on top of the API rules](homework/02-android-app-rules.jpg) | [`event-tickets-android`](https://github.com/events-ticket-booking/event-tickets-android/blob/main/README.md) |
 
 ## Backend documentation
 
-The Event Tickets API: a REST API for browsing events and booking tickets. Customers register, log in with a JWT, and book up to 4 tickets per booking. Admins manage events. Code and setup: [`backend/`](../backend/README.md).
+The Event Tickets API: a REST API for browsing events and booking tickets. Customers register, log in with a JWT, and book up to 4 tickets per booking. Admins manage events. Code and setup: [`event-tickets-backend`](https://github.com/events-ticket-booking/event-tickets-backend/blob/main/README.md).
 
 | Document | What it covers |
 |---|---|
@@ -23,7 +23,7 @@ The Event Tickets API: a REST API for browsing events and booking tickets. Custo
 | [Testing with PowerShell](testing-with-powershell.md) | Step-by-step manual test of every rule from PowerShell |
 | [Testing with curl](testing-with-curl.md) | The same manual test from a macOS / Linux terminal (zsh or bash) |
 | [Testing with Postman](testing-with-postman.md) | Endpoints, payloads and a step-by-step manual test plan |
-| [`api.http`](../backend/api.http) | Runnable requests for every endpoint (IntelliJ / VS Code REST Client) |
+| [`api.http`](https://github.com/events-ticket-booking/event-tickets-backend/blob/main/api.http) | Runnable requests for every endpoint (IntelliJ / VS Code REST Client) |
 
 At a glance:
 
@@ -34,11 +34,8 @@ At a glance:
 
 ## Android documentation
 
-- [App README](../android/README.md): how to run it, and where each homework rule is implemented
+- [App README](https://github.com/events-ticket-booking/event-tickets-android/blob/main/README.md): how to run it, and where each homework rule is implemented
 
-## Workspace
-
-[`workspace/`](workspace/) holds copies of the root documents (`CLAUDE.md`, `README.md`). Edit the root files, then run `sh docs/workspace/sync.sh` to update the copies.
 
 ## External references
 

@@ -63,7 +63,7 @@ Check that it's up:
 Invoke-RestMethod http://localhost:8090/actuator/health      # status: UP
 ```
 
-Then follow [testing-with-powershell.md](testing-with-powershell.md), [testing-with-curl.md](testing-with-curl.md) (macOS / Linux) or [testing-with-postman.md](testing-with-postman.md), or try the requests in [`api.http`](../backend/api.http).
+Then follow [testing-with-powershell.md](testing-with-powershell.md), [testing-with-curl.md](testing-with-curl.md) (macOS / Linux) or [testing-with-postman.md](testing-with-postman.md), or try the requests in [`api.http`](https://github.com/events-ticket-booking/event-tickets-backend/blob/main/api.http).
 
 Build a runnable jar:
 
@@ -109,7 +109,7 @@ java -jar target\event-tickets-0.0.1-SNAPSHOT.jar
 6. Controller
 7. URL authorization rules in `SecurityConfig` if the new paths aren't covered by "authenticated"
 8. Unit tests for the service and an `*IT` test for the HTTP contract
-9. Update `docs/api.md` and `docs/business-rules.md`
+9. Update `api.md` and `business-rules.md` in this repo
 
 ## Troubleshooting
 
