@@ -10,7 +10,7 @@
 
 ## 1. Database
 
-The app uses the self-hosted PostgreSQL by default (`192.168.56.2:54311/kajidb`). Docker Compose runs only the API.
+The app uses the self-hosted PostgreSQL by default (`192.168.56.2:54311/event_ticket_booking`). Docker Compose runs only the API.
 
 To use your own PostgreSQL instead, and for the integration tests, create these databases:
 
@@ -27,9 +27,9 @@ All settings are in `src/main/resources/application.yml` and can be overridden w
 
 | Env var | Property | Default |
 |---|---|---|
-| `DB_URL` | `spring.datasource.url` | `jdbc:postgresql://192.168.56.2:54311/kajidb` |
-| `DB_USERNAME` | `spring.datasource.username` | `kaji` |
-| `DB_PASSWORD` | `spring.datasource.password` | see `application.yml` |
+| `DB_URL` | `spring.datasource.url` | `jdbc:postgresql://192.168.56.2:54311/event_ticket_booking` |
+| `DB_USERNAME` | `spring.datasource.username` | `events_ticket_user` |
+| `DB_PASSWORD` | `spring.datasource.password` | none, must be set |
 | `JWT_SECRET` | `app.jwt.secret` | dev-only value (must be ≥ 32 chars) |
 | `JWT_EXPIRATION` | `app.jwt.expiration` | `1h` (any Spring duration: `30m`, `2h`, ...) |
 | `ADMIN_EMAIL` | `app.admin.email` | `admin@tickets.local` |
